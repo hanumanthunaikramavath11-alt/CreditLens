@@ -1,5 +1,7 @@
 # CreditLens 2.1
 
+[![CreditLens CI](https://github.com/hanumanthunaikramavath11-alt/CreditLens/actions/workflows/ci.yml/badge.svg)](https://github.com/hanumanthunaikramavath11-alt/CreditLens/actions/workflows/ci.yml)
+
 **Credit risk research lab — probability of default, loss given default, expected loss, and historical policy simulation.**
 
 CreditLens combines supervised ML, calibration, unsupervised borrower profiling, a FastAPI service and a Streamlit dashboard. It is a portfolio/research project, **not a production lending, underwriting, pricing or adverse-action system**.
