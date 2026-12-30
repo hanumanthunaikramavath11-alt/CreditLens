@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.pytest_cache/
+.coverage
+# Local data and generated model artifacts
+data/
+outputs/
+outputs_real*/
+*.joblib
+*.csv.gz
+*.log
+.env
+.DS_Store

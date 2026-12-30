@@ -1,0 +1,19 @@
+{
+  "source": "historical_lending_club",
+  "t_low": 0.3825,
+  "t_high": 0.51,
+  "test_profit": {
+    "approve_all": 44832358.27252292,
+    "model_below_reject_threshold": 44820770.64170967,
+    "auto_approve_only": 43763721.414412536
+  },
+  "test_profit_complete_rows": 54919,
+  "decisions": {
+    "approve": 52752,
+    "review": 2146,
+    "reject": 21
+  },
+  "loss_comparison_rows": 54919,
+  "expected_loss_total": 43794933.126537174,
+  "actual_loss_total": 52809709.48909905
+}

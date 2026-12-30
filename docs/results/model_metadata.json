@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "source": "historical_lending_club",
+  "model": "stacking",
+  "loss_model": "lasso",
+  "created_utc": "2026-12-30T21:08:20.345942+00:00",
+  "seed": 42,
+  "sample_size": 120000,
+  "split_sizes": {
+    "train": 33685,
+    "tune": 10465,
+    "calibration": 10465,
+    "policy": 10466,
+    "test": 54919
+  },
+  "test_metrics": {
+    "ROC_AUC": 0.682619595522131,
+    "PR_AUC": 0.24907820568479655,
+    "Brier": 0.11970575146964305
+  },
+  "test_default_rate": 0.14728964474954023,
+  "test_loss_mae": 0.18765324426374894,
+  "tuning_pr_auc": {
+    "random_forest": 0.23349328073764974,
+    "xgboost": 0.23755210880402328,
+    "lightgbm": 0.2374381393274308,
+    "stacking": 0.23779700231775797
+  },
+  "t_low": 0.3825,
+  "t_high": 0.51,
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.5.0",
+    "shap": "0.54.1"
+  },
+  "warning": "Educational research only; not suitable for real lending decisions or pricing."
+}
